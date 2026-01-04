@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="description" content="Ledkrysset Stuguthyrning i Jamtland Sweden">
+    <title>Ledkrysset Stuguthyrning i Jämtland</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Ledkrysset Stuguthyrning i Jämtland</h1>
+
+        <nav id="main-nav">
+
+            <a href="index.html">Välkommen</a>
+            <a href="bokastuga.html">Boka stuga</a>
+            <a href="bokaaktivitet.html" class="active">Boka aktivitet</a>
+            <a href="hitta.html">Hitta</a>
+            <a href="kontakt.html">Kontakt</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="grid">
+
+            <section class="item booking-section">
+
+                <article>
+
+                    <h2>Välkommen till vår bokningssida för aktiviteter!</h2>
+
+                    <p>Fyll i formuläret för att boka din aktivitet hos Ledkrysset Stuguthyrning i Jämtland. <br><br>
+                        Det går även bra att boka aktivitet när du kommer. <br><br>
+                        Vi ser fram emot att hjälpa dig att skapa minnesvärda upplevelser i vår vackra fjällmiljö.
+                    </p>
+
+                    <section class="gallery">
+
+                        <div class="gallery-grid">
+
+                            <img src="Bilder/skotertur.webp" alt="Skotertur">
+                            <img src="Bilder/svampplockning.webp" alt="Svampplockning">
+                            <img src="Bilder/vandringsled.webp" alt="Fjällvandring">
+                            <img src="Bilder/skotertur2.webp" alt="Skotertur">
+
+                        </div>
+
+                    </section>
+
+                </article>
+
+            </section>
+
+            <section class="item booking-section">
+
+                <h2>Vänligen fyll i nedan för att boka din aktivitet</h2>
+
+                <form class="booking-form">
+
+                    <label for="name">Namn:</label>
+                    <input type="text" id="name" name="name" autocomplete="name">
+
+                    <label for="phone">Telefon:</label>
+                    <input type="text" id="phone" name="phone" required>
+
+                    <label for="email">E-post:</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="activity">Välj aktivitet:</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">--Välj en aktivitet--</option>
+                        <option value="skoter">Skotertur</option>
+                        <option value="skoterochfiske">Skotertur och fiske</option>
+                        <option value="svampplockning">Svampplockning</option>
+                        <option value="bärplockning">Bärplockning</option>
+                        <option value="Fjällvandring">Fjällvandring</option>
+                        <option value="Fjällvandring och fiske">Fjällvandring och fiske</option>
+                    </select><br>
+
+                    <label for="date">Datum för aktivitet:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <button type="submit">Boka</button>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Ledkrysset Stuguthyrning i Jämtland AB | Åkersjön 234 | Föllinge</p>
+        <p>E-postadress: info@ledkrysset.se</p>
+        <p>Telefon: 070-123 45 67</p>
+    </footer>
+
+</body>
+
+</html>
